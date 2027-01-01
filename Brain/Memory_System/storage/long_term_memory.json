@@ -1,0 +1,18 @@
+{
+    "interactions": [
+        {
+            "timestamp": "2026-12-25T10:01:07.813918",
+            "speaker_id": "Ankan",
+            "input": "What is your status?",
+            "output": "All brain systems are initializing. Memory and Intelligence Core are online."
+        },
+        {
+            "timestamp": "2026-12-25T16:05:37.034986",
+            "speaker_id": "Ankan",
+            "input": "What is your status?",
+            "output": "All brain systems are initializing. Memory and Intelligence Core are online."
+        }
+    ],
+    "facts": {},
+    "preferences": {}
+}

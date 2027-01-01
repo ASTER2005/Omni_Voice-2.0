@@ -1,0 +1,22 @@
+2026-12-25T16:05:37.033912 | 0bec8493-f87 | ALLOW | speaker=Ankan | action=query_brain | risk=read_only | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:07:09.009586 | aea40b0c-58f | ALLOW | speaker=Ankan | action=query_brain | risk=read_only | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:19:10.546603 | 0ccc997c-d99 | ALLOW | speaker=Ankan | action=system_status | risk=read_only | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:19:10.546603 | 5aab0001-cde | ALLOW | speaker=Ankan | action=open_app | risk=system_control | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:19:10.555676 | 15f70f2b-2cb | DENY | speaker=Guest | action=open_app | risk=system_control | device=local_pc | confirm=False | reason=Role 'Guest' is not authorized for risk level 'system_control'.
+2026-12-25T16:19:10.563561 | bc1f3030-16c | ALLOW | speaker=Ankan | action=remember_fact | risk=system_control | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:19:10.951892 | 67935956-9e5 | ALLOW | speaker=Ankan | action=query_brain | risk=read_only | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:19:10.952791 | eacb0a5b-055 | ALLOW | speaker=Ankan | action=system_status | risk=read_only | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:21:07.851428 | 0f2e4455-fb8 | ALLOW | speaker=Ankan | action=system_status | risk=read_only | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:21:07.851428 | 1100cbd0-2a7 | ALLOW | speaker=Ankan | action=open_app | risk=system_control | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:21:07.858455 | ef6fa924-4ed | DENY | speaker=Guest | action=open_app | risk=system_control | device=local_pc | confirm=False | reason=Role 'Guest' is not authorized for risk level 'system_control'.
+2026-12-25T16:21:07.865973 | e78402f3-407 | ALLOW | speaker=Ankan | action=remember_fact | risk=system_control | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:21:11.039885 | 1fc06373-9ba | ALLOW | speaker=Ankan | action=query_brain | risk=read_only | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:21:11.040888 | 43c18fa3-077 | ALLOW | speaker=Ankan | action=system_status | risk=read_only | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:21:19.840271 | 47619d31-637 | ALLOW | speaker=Ankan | action=system_status | risk=read_only | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:21:19.840271 | ecc4d1c7-729 | ALLOW | speaker=Ankan | action=open_app | risk=system_control | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2026-12-25T16:21:19.849817 | 4d05e3db-342 | DENY | speaker=Guest | action=open_app | risk=system_control | device=local_pc | confirm=False | reason=Role 'Guest' is not authorized for risk level 'system_control'.
+2026-12-25T16:21:19.857737 | 75e868d1-e41 | ALLOW | speaker=Ankan | action=remember_fact | risk=system_control | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2027-01-01T17:03:56.367684 | ec715c0a-d77 | ALLOW | speaker=Ankan | action=system_status | risk=read_only | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2027-01-01T17:03:56.367684 | fd720007-548 | ALLOW | speaker=Ankan | action=open_app | risk=system_control | device=local_pc | confirm=False | reason=Authorized by RBAC policy.
+2027-01-01T17:03:56.376622 | 99a86076-941 | DENY | speaker=Guest | action=open_app | risk=system_control | device=local_pc | confirm=False | reason=Role 'Guest' is not authorized for risk level 'system_control'.
+2027-01-01T17:03:56.384638 | bdabc7cb-e48 | ALLOW | speaker=Ankan | action=remember_fact | risk=system_control | device=local_pc | confirm=False | reason=Authorized by RBAC policy.

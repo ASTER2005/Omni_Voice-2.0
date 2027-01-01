@@ -1,0 +1,54 @@
+# ═══════════════════════════════════════════════════════════════
+#  Omni_Voice Brain Configuration
+# ═══════════════════════════════════════════════════════════════
+
+brain:
+  name: "Omni_Voice Brain"
+  persona: "Jarvis"
+  default_speaker: "Ankan"
+
+models:
+  primary_provider: "gemini"          # gemini | ollama | local_stub
+  fallback_chain:
+    - "gemini"
+    - "ollama"
+    - "local_stub"
+  gemini:
+    api_key_env: "GEMINI_API_KEY"
+    fast_model: "gemini-2.5-flash"
+    reasoning_model: "gemini-2.5-pro"
+    vision_model: "gemini-2.5-flash"
+    timeout_s: 20
+  ollama:
+    base_url: "http://localhost:11434"
+    fast_model: "llama3.2"
+    reasoning_model: "llama3.1"
+    vision_model: "llava"
+    timeout_s: 30
+
+security:
+  audit_log_path: "c:/AI_Automation/Brain/Security_Layer/audit.log"
+  confirm_risk_levels:
+    - "destructive"
+  roles:
+    Ankan:
+      role: "Admin"
+      allowed_risks:
+        - "read_only"
+        - "system_control"
+        - "network_external"
+        - "destructive"
+    Trusted:
+      role: "Trusted"
+      allowed_risks:
+        - "read_only"
+        - "system_control"
+    Guest:
+      role: "Guest"
+      allowed_risks:
+        - "read_only"
+
+memory:
+  storage_dir: "c:/AI_Automation/Brain/Memory_System/storage"
+  max_working_memory: 10
+  sqlite_db: "c:/AI_Automation/Brain/Memory_System/storage/brain_memory.db"
